@@ -2,7 +2,7 @@
 
 **Інтерактивний аналітичний проєкт у Tableau про динаміку пенсій, інфляцію, регіональні відмінності та структуру пенсійних виплат в Україні.**
 
-[Переглянути інтерактивну візуалізацію в Tableau Public](https://public.tableau.com/views/20242026/sheet10?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
+[Переглянути інтерактивну візуалізацію в Tableau Public](https://public.tableau.com:9443/views/20242026/OverallPensionSituationinUkraine?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
 
 ---
 
