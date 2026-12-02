@@ -1,4 +1,4 @@
-## [English](https://github.com/zinchenko042001-cod/kupivelna-spromozhnist-pensioneriv-ukrainy-2024-2026-/commit/7c8457420f2df23c371d9e20ce6e7b2ac35cb9e6)
+## [English]([https://github.com/zinchenko042001-cod/kupivelna-spromozhnist-pensioneriv-ukrainy-2024-2026-/commit/7c8457420f2df23c371d9e20ce6e7b2ac35cb9e6](https://github.com/zinchenko042001-cod/kupivelna-spromozhnist-pensioneriv-ukrainy-2024-2026-/blob/main/pension-purchasing-power-ukraine.md))
 
 ## Купівельна спроможність пенсіонерів в Україні (2024 - 2026)
 
